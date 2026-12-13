@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pilot Manual - MiG-29 WW MFD</title>
-<meta name="description" content="Pilot manual for the Vitezovi MiG-29 MFD add-on: power and start-up, every MFD page with annotated pictures, cartridges, options and troubleshooting.">
+<title>Pilot Manual - SLS COLLAR for the MiG-29A</title>
+<meta name="description" content="Pilot manual for SLS COLLAR, the MFD add-on for the DCS MiG-29A (formerly the Vitezovi MiG-29 MFD): setup and SLS Hub, Link 16, air refuelling, power and start-up, every MFD page with annotated pictures, cartridges, options and troubleshooting.">
 <link rel="icon" href="img/x12.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,7 +171,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 </head>
 <body>
 <header class="site-nav"><div class="wrap">
-  <a class="brand" href="./">MiG-29 WW MFD</a>
+  <a class="brand" href="./">SLS COLLAR</a>
   <nav aria-label="Site">
     <a href="./">Overview</a>
     <a href="manual.html" aria-current="page">Pilot manual</a>
@@ -180,18 +180,35 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
   </nav>
 </div></header>
 <div class="wrap man">
-  <aside class="toc" aria-label="Contents"><b>Contents</b><ol><li><a href="#new-in-v1-8-6">New in v1.8.6</a></li><li><a href="#before-you-fly">Before you fly</a></li><li><a href="#power-and-start-up">Power and start-up</a></li><li><a href="#the-bezel">The bezel</a></li><li><a href="#menu-and-moving-between-pages">MENU and moving between pages</a></li><li><a href="#sa-page">SA page</a></li><li><a href="#picture-and-intc">PICTURE and INTC</a></li><li><a href="#nav-page">NAV page</a></li><li><a href="#hsi-com-nav-fpas-sms-flt-and-rwr">HSI, COM/NAV, FPAS, SMS, FLT and RWR</a></li><li><a href="#loft-page">LOFT page</a></li><li><a href="#ufcp-buttons-and-the-stp-switch">UFCP buttons and the STP switch</a></li><li><a href="#data-cartridges-drawings-and-the-dtc-planner">Data cartridges, drawings and the DTC Planner</a></li><li><a href="#using-the-dtc-planner">Using the DTC Planner</a></li><li><a href="#options-settings-and-troubleshooting">Options, settings and troubleshooting</a></li></ol></aside>
+  <aside class="toc" aria-label="Contents"><b>Contents</b><ol><li><a href="#new-in-collar">New in SLS COLLAR 1.9.7</a></li><li><a href="#extras">Extras: Link 16, air refuelling, IFR probe</a></li><li><a href="#new-in-v1-8-6">New in v1.8.6</a></li><li><a href="#before-you-fly">Before you fly</a></li><li><a href="#power-and-start-up">Power and start-up</a></li><li><a href="#the-bezel">The bezel</a></li><li><a href="#menu-and-moving-between-pages">MENU and moving between pages</a></li><li><a href="#sa-page">SA page</a></li><li><a href="#picture-and-intc">PICTURE and INTC</a></li><li><a href="#nav-page">NAV page</a></li><li><a href="#hsi-com-nav-fpas-sms-flt-and-rwr">HSI, COM/NAV, FPAS, SMS, FLT and RWR</a></li><li><a href="#loft-page">LOFT page</a></li><li><a href="#ufcp-buttons-and-the-stp-switch">UFCP buttons and the STP switch</a></li><li><a href="#data-cartridges-drawings-and-the-dtc-planner">Data cartridges, drawings and the DTC Planner</a></li><li><a href="#using-the-dtc-planner">Using the DTC Planner</a></li><li><a href="#options-settings-and-troubleshooting">Options, settings and troubleshooting</a></li></ol></aside>
   <article class="doc">
-    <h1>Vitezovi MiG-29 MFD Pilot Manual</h1>
-    <p>How to fly with the Vitezovi MiG-29 MFD add-on v1.8.6: one MFD with situational awareness, navigation, intercept, fuel, stores and RWR pages, on top of KRN MODS' MiG-29A(M) Cockpit Modernization.</p>
+    <h1>SLS COLLAR Pilot Manual</h1>
+    <p>How to fly with SLS COLLAR 1.9.7 by Short Leash Systems, formerly the Vitezovi MiG-29 MFD add-on: one MFD with situational awareness, navigation, intercept, fuel, stores and RWR pages, a helmet display and optional extras, on top of KRN MODS' MiG-29A(M) Cockpit Modernization.</p>
+<p><strong>Names since 1.9.7:</strong> the controls category is now <strong>SLS COLLAR MFD</strong> (your key and HOTAS assignments stay), the Special options panel is titled "SLS COLLAR MFD", the planner is the COLLAR Planner and the example cartridges are COLLAR ROUTE 20, COLLAR FLIGHT 40 and COLLAR GCI NETWORK. Your settings stay in <code>Saved Games\DCS\Vitezovi-MFD-Addon</code>. The sections from "Before you fly" on were written for v1.8.6 and still use the old names in places.</p>
+<h2 id="new-in-collar">New in SLS COLLAR 1.9.7</h2>
+<p><strong>Setup:</strong> download <a href="https://github.com/WWNyuu/vitezovi-mig29-mfd/releases/latest/download/SLS_COLLAR_Setup_web.exe">SLS_COLLAR_Setup_web.exe</a> (under 1 MB) and run it with DCS closed. It is not code-signed, so Windows SmartScreen warns on the first start: "More info", then "Run anyway". It finds your DCS and Saved Games folders, downloads COLLAR and KRN's cockpit mod V1.0.3 (about 155 MB; KRN's mod is included with KRN's agreement, an unchanged copy you already have is used as it is) and asks what to install: <strong>Full</strong>, <strong>Bolt-on only</strong> (nothing that touches the integrity check) or your own pick. Every feature carries a label: <code>IC-SAFE</code> passes the multiplayer integrity check, <code>WITH CARE</code> may be flagged by servers that check pure scripts (night vision goggles), <code>BREAKS IC</code> fails it (HUD symbols, air refuelling, IFR probe), <code>NATIVE</code> is a program file DCS loads (Link 16 overlay). The setup also asks for units, the start-up screens and the HUD style. Remove puts DCS and KRN's mod back exactly as they were.</p>
+<p><strong>SLS Hub</strong> stays in the system tray after the setup. <em>Switches</em>: turn any feature on or off, then Apply (with DCS closed). <em>MP-safe mode</em>: one tick takes everything out that fails the integrity check, untick and it comes back. <em>Repair</em>: a DCS update or repair puts ED's files back; the hub notices it, shows an amber line and a Repair button, and puts COLLAR's changes and binds back. <em>Updates</em>: a new version is one click.</p>
+<p><strong>Helmet display:</strong> with the Special option "HMD" on, the bind <em>HMD (helmet display) on/off</em> and the visor down show heading, speed, altitude, the steerpoint, datalink contacts, your flight, SPO-15 threats and missile warnings in front of you. FPAS right keys: <code>HMD+</code> / <code>HMD-</code> brightness, <code>VISR</code> (display without the visor), <code>HMD RWR</code>, <code>HMD FLT</code>; green = on. The size is a slider in the Special options.</p>
+<p><strong>HUD symbols</strong> (a feature in the setup, off by default, breaks the integrity check): COLLAR's symbols on the MiG-29A's own HUD. The bind <em>HUD style</em> steps STOCK / ADD / REPLACE in flight, <em>HUD declutter</em> full / reduced / minimum. NAV steerpoint, ILS with the gear down (decluttered landing HUD), heading tape, speed and altitude, vertical speed arc, air-to-air lock marker, radar contacts and launch zone, and an air-to-ground CCIP / CCRP sight for gun, rockets and bombs (binds <em>HUD A-G: release / designate</em> and <em>HUD A-G: CCIP / CCRP steerpoint</em>).</p>
+<p><strong>SA page:</strong> airfields with runway lines and names and steerpoint names (bind <em>SA names on/off</em>); mission editor drawings (GEO key: ALL, DTC only, OFF); right 4 height-difference labels, right 5 SPO-15 threats on the SA page, and with the SPO-15 powered its ABOVE / BELOW lamps and signal-strength ring left of the heading box. The target box shows the aircraft type and the height difference; while slewing, the cursor's lat / long. Your own radar's contacts are part of the picture. SA cursor binds (up / down / left / right; press short = EXP, hold = MARK); stepping the range keeps the cursor on its contact.</p>
+<p><strong>Other pages:</strong> RWR page and helmet display warn of missiles in the air (Special option "RWR missile warnings"). HSI page: ILS-style bars on the attitude ball for the runway end you are lined up with (bottom 2 <code>ILS</code>). MENU bottom 2 <code>TRUE / MAG</code>. FLT: up to eight members with place numbers, you in the list, <code>UP</code> to reorder, help lines. COM: R-862 channels learnt from the jet's radio (<code>LEARN</code>), UFCP keys 5 / 6 for the SRS UHF radio and 9 / 10 for SRS VHF. BINGO and ALT MAX / MIN banners red and blinking. Key backlight for KRN's UFCP and MFD keys, and a key click. HSI and LOFT pages update 60 times a second.</p>
+<p><strong>Fixes since v1.8.6:</strong> speed on the HSI page read low at high Mach; RWR rear left and right were mirrored (RWR page and SA); RWR page now 20 updates a second; RSBN channel on NAV was one too high; steerpoints picked with the STP switch or the NAV panel now sequence on by themselves; the COM page shows the radio presets of the cartridge stored with your jet in the mission.</p>
+<p><strong>New Special options</strong> (Options &gt; Special &gt; MIG-29AM &gt; SLS COLLAR MFD): HMD and its size, RWR missile warnings, Real MFI-55 cursor (a dark arrow on the SA page instead of the square), Aggressor / Red Flag (kill marks, KNOCK IT OFF and script messages on the MFD).</p>
+<h2 id="extras">Extras: Link 16, air refuelling, IFR probe</h2>
+<p>Three extras since setup 0.4.1, each a tick on the setup's Extras page and a switch in SLS Hub. A new install with Full has them on; after an update from 0.4.0 they stay off until you tick them. Each one needs the one before it.</p>
+<p><strong>Link 16 overlay</strong> (<code>NATIVE</code>): friendly Link 16 tracks and your flight's fuel on the MFD, read from DCS's own Link 16. On servers that block the export the SA and FLT pages still get the friendly picture (an AWACS on the net helps); your own jet's data always comes from the export. It is a program file (DLL) that DCS loads from Saved Games; it changes nothing in the DCS folder, but some antivirus tools ask about it. A DCS update can stop it working until COLLAR is updated; SLS Hub then offers the update.</p>
+<p><strong>Air-to-air refuelling</strong> (<code>BREAKS IC</code>, needs the overlay): the MiG-29A takes fuel from probe-and-drogue tankers such as the Il-78. Call the tanker on the radio menu like in any probe-equipped jet, wait to be cleared in, fly the probe into the basket and hold position. Fuel flows at about 900 kg a minute, into the internal tanks first and then into the centreline tank, and you hear the tanker's call when you are full. It changes ED's files in the DCS folder, so it fails the integrity check.</p>
+<p><strong>Fixed IFR probe</strong> (<code>BREAKS IC</code>, needs air refuelling): the refuelling probe as a 3D model on the left forward fuselage, brown front tube and bare alloy rear tube. It hangs on its own station <strong>IFR</strong>: load it in the mission editor or the rearm window. Refuelling works with or without it.</p>
+<p><strong>On strict servers:</strong> tick MP-safe mode in SLS Hub (DCS closed). It takes air refuelling, the IFR probe and the HUD symbols out and puts them back when you untick it. The overlay may stay.</p>
 <h2 id="new-in-v1-8-6">New in v1.8.6</h2>
-<p><strong>Night vision goggles:</strong> ED's MiG-29A has none; tick Options &gt; Special &gt; MIG-29AM &gt; "Night vision goggles" and they are there from the next mission you load. Bind them in the <strong>Vitezovi MFD</strong> controls (on/off, gain up, gain down). The switch is off again at every DCS start and the add-on puts ED's cockpit files back when DCS closes. Servers that check "pure scripts" flag you for the rest of that DCS session once the goggles were in, so restart DCS with the switch off before joining one.</p>
+<p><strong>Night vision goggles:</strong> ED's MiG-29A has none; tick Options &gt; Special &gt; MIG-29AM &gt; "Night vision goggles" and they are there from the next mission you load. Bind them in the <strong>Vitezovi MFD</strong> controls (now <strong>SLS COLLAR MFD</strong>) (on/off, gain up, gain down). The switch is off again at every DCS start and the add-on puts ED's cockpit files back when DCS closes. Servers that check "pure scripts" flag you for the rest of that DCS session once the goggles were in, so restart DCS with the switch off before joining one.</p>
 <p><strong>NVG mode and brightness:</strong> MENU left 5 <code>NVG</code> takes the MFD, the UFCP and the radio display down to 30 % of the lowest brightness (<code>nvg_light</code>); BRT up or DAY ends it. The UFCP and the radio display now dim together with the MFD (<code>ufcp_follow_brightness = false</code> turns that off).</p>
 <p><strong>SA page:</strong> while the radar switch is ON, the radar's ±60° cone, split into left / centre / right by dotted lines at ±30° (<code>rdr_cone = false</code>: off). The cone is as long as the radar's actual range from the mode knob (lower knob on the radar panel): 100 km normal, 10 km vertical scan, 150 km head-on, 50 km pursuit, with the range ("100KM") on a label just inside the arc. Decentred (DCTR), the range ring sits higher and covers 1.5 times the range at the same scale (80 KM becomes 120 KM), so it shows how far ahead you actually see. Your own missiles in flight get a symbol on their course and the seconds to the contact they fly at ("23S"; <code>msl_show = false</code>: off). Contact symbols are 45 % bigger, hostiles a red diamond turned with their course, labels in two lines ("A5.5 R12" / "M0.72") in a thicker font (<code>contact_style = "old"</code>: the old look). The target box bottom right is 15 % bigger and bold: bearing / range first, then altitude and Mach, then bullseye. At SYM 1 the airfields of the map with their runway direction (<code>sa_airfields = false</code>: off). The datalink picture uses a radar range per aircraft type.</p>
 <p><strong>HSI page:</strong> flight instruments on top (speed tape, attitude with a flight path marker, altitude tape, 60 updates a second) and the HSI under them (<code>hsi_layout = "old"</code>: the old page). Right 2 / 3 <code>ALT MAX</code> / <code>ALT MIN</code>: type an altitude on the UFCP keypad; crossing it shows a warning on every page and on the UFCP for 8 seconds. Right 4 <code>FD</code>: flight director bars to the active steerpoint and the altitude you had. Right 5 <code>RAD ALT</code>, bottom 1 <code>IAS / TAS</code>. CRS now follows the route leg (<code>LEG</code>); a typed CRS or STP holds your own (<code>SET</code>).</p>
 <p><strong>COM/NAV and cartridges:</strong> the DTC Planner's RADIOS tab has 20 VHF and 20 UHF presets for SRS radios 2 and 3, loaded with the cartridge. Right 3 <code>SQK</code> + 4 digits sets the SRS squawk, right 4 <code>IDNT</code> sends IDENT.</p>
 <p><strong>Also:</strong> Cyrillic SPO-15 letters on the RWR page (<code>rwr_cyrillic = false</code>: Latin). MENU bottom left <code>KM/M</code> switches units in flight. The UFCP COM key opens COM/NAV and the circle key a repeater of the jet's HDD; pressing either again goes back. LOFT updates 60 times a second, NAV 20. The pages are lighter on DCS (about 17 % fewer pieces).</p>
 <h2 id="before-you-fly">Before you fly</h2>
+<p><strong>Since 1.9.7 the setup does all of this</strong> (see <a href="#new-in-collar">New in SLS COLLAR</a>): it brings KRN's mod, installs, builds the map textures, adds the binds and removes it all again, and SLS Hub repairs the install after a DCS update. The steps below are for the v1.8.6 zip add-on, which stays available.</p>
 <p>You need two things installed before the add-on: the DCS MiG-29A Fulcrum module and KRN MODS' "MiG-29A(M) Cockpit Modernization" V1.0.3, unzipped into <code>Saved Games\DCS\Mods\tech</code> as KRN describes.</p>
 <p>Download KRN's mod from its release page: <a href="https://files.digitalcombatsimulator.com/en/files/3350140/">MiG-29A(M) Cockpit Modernization on DCS User Files</a>.</p>
 <p><strong>Install</strong></p>
@@ -205,7 +222,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 <p><strong>Units:</strong> the MFD uses the units you chose for the jet itself, Options &gt; Special &gt; MiG-29 &gt; Avionics Units: Imperial gives NM, feet, knots and pounds, Metric (Native) km, metres, km/h and kg. See <a href="#options-settings-and-troubleshooting">Options, settings and troubleshooting</a> to set it for the MFD alone.</p>
 <p><strong>Remove:</strong> double-click <code>UNINSTALL.bat</code>. KRN's original files come back and KRN's mod works on its own.</p>
 <p><strong>If the installer says KRN's files are not originals</strong> (another KRN version, or the old all-in-one Vitezovi package): delete KRN's folder, unzip KRN's mod again, run <code>INSTALL.bat</code> again.</p>
-<p><strong>HOTAS binds:</strong> <code>INSTALL.bat</code> also adds every MFD and UFCP button of the add-on to the MiG-29's own controls: Options &gt; Controls &gt; MiG-29, category <strong>Vitezovi MFD</strong> (67 controls: POWER, all bezel buttons, BRT, DAY / NIGHT, SYM, the UFCP keypad, MRK / DIR / NAV, the STP switch, KRN's other UFCP buttons, since v1.8.5 SRS radio 2 / 3 channel and volume up / down, and since v1.8.6 night vision goggles on/off and gain up / down). A bind does exactly what a click on the button does. A DCS update or repair takes them out of the list again: run <code>INSTALL.bat</code> again (the start-up test then shows NO HOTAS BINDS on the UFCP LINK line); your own assignments come back with them. With DCS under <code>C:\Program Files</code>, right-click <code>INSTALL.bat</code> &gt; Run as administrator for the binds. If the installer says it did not find DCS's install folder, open a command prompt in the add-on folder and run <code>INSTALL.bat -DcsPath "D:\DCS World"</code> (your DCS folder).</p>
+<p><strong>HOTAS binds:</strong> <code>INSTALL.bat</code> also adds every MFD and UFCP button of the add-on to the MiG-29's own controls: Options &gt; Controls &gt; MiG-29, category <strong>Vitezovi MFD</strong>, since 1.9.7 <strong>SLS COLLAR MFD</strong> (67 controls in v1.8.6, 78 in 1.9.7 with SA cursor, SA names, HMD and HUD binds: POWER, all bezel buttons, BRT, DAY / NIGHT, SYM, the UFCP keypad, MRK / DIR / NAV, the STP switch, KRN's other UFCP buttons, since v1.8.5 SRS radio 2 / 3 channel and volume up / down, and since v1.8.6 night vision goggles on/off and gain up / down). A bind does exactly what a click on the button does. A DCS update or repair takes them out of the list again: run <code>INSTALL.bat</code> again (the start-up test then shows NO HOTAS BINDS on the UFCP LINK line); your own assignments come back with them. With DCS under <code>C:\Program Files</code>, right-click <code>INSTALL.bat</code> &gt; Run as administrator for the binds. If the installer says it did not find DCS's install folder, open a command prompt in the add-on folder and run <code>INSTALL.bat -DcsPath "D:\DCS World"</code> (your DCS folder).</p>
 <p><strong>Updating KRN's mod later:</strong> uninstall the add-on first, update KRN, then install the add-on version made for that KRN version.</p>
 <p><strong>Test missions</strong> (installed to <code>Saved Games\DCS\Missions</code>):</p>
 <ul>
@@ -855,7 +872,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 </table></div>
 <p>With a cartridge loaded the UFCP shows the add-on's steerpoint: line 1 "STP P3", line 2 its true bearing and distance, the same numbers as the SA and NAV pages. With MSN the STP switch stays KRN's own (mission route).</p>
 <h2 id="data-cartridges-drawings-and-the-dtc-planner">Data cartridges, drawings and the DTC Planner</h2>
-<p>A cartridge is a MiG-29 <code>.dtc</code> file in <code>Saved Games\DCS\DTC</code>, made in DCS's own DTC editor or in the Vitezovi DTC Planner. Only cartridges for the current map are listed.</p>
+<p>A cartridge is a MiG-29 <code>.dtc</code> file in <code>Saved Games\DCS\DTC</code>, made in DCS's own DTC editor or in the COLLAR Planner (the Vitezovi DTC Planner before 1.9.7). Only cartridges for the current map are listed.</p>
 <ul>
 <li><strong>One cartridge for both worlds:</strong> its 3 waypoints, 3 airfields and 3 RSBN channels drive the jet's own navigation; its route (any length) drives the NAV and SA pages.</li>
 <li><strong>Member tags:</strong> start a point's note with member numbers ("1 IP", "12 TGT"); see Member routes on the NAV page. Notes hold 7 characters.</li>
@@ -893,10 +910,10 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 </tr>
 </tbody>
 </table></div>
-<p>SA page right 1 GEO shows or hides them; threats seen over the datalink stay. "LOADED \<name> +GEO" confirms a cartridge with drawings.</p>
+<p>SA page right 1 GEO shows or hides them; threats seen over the datalink stay. "LOADED &lt;name&gt; +GEO" confirms a cartridge with drawings.</p>
 <p><strong>The DTC Planner</strong> makes these files for you: see <a href="#using-the-dtc-planner">Using the DTC Planner</a> below.</p>
 <h2 id="using-the-dtc-planner">Using the DTC Planner</h2>
-<p>The planner is the single file <code>Vitezovi DTC Planner.html</code> in the <code>Vitezovi DTC Planner</code> folder of the download. Double-click it and it opens in Chrome or Edge. It works offline with every DCS map built in, so you can pass the file on to squad mates as it is. It remembers the last cartridge you worked on in that browser.</p>
+<p>The planner is the single file <code>COLLAR Planner.html</code> in the <code>COLLAR Planner</code> folder of the download (<code>Vitezovi DTC Planner.html</code> in v1.8.6). Double-click it and it opens in Chrome or Edge. It works offline with every DCS map built in, so you can pass the file on to squad mates as it is. It remembers the last cartridge you worked on in that browser.</p>
 <p>It also runs <a href="planner/#mig29">online</a>, as the WW DTC Planner: the same MiG-29 planner, plus the ones for the F-15C SIT (WW) and Su-27 Radio (WW) add-ons. Pick <b>MiG-29A</b> at the top; it remembers your choice.</p>
 <p><strong>The screen</strong></p>
 <figure class="fig wide"><div class="shot"><a href="img/dtc_overview.png" title="Open full size"><img src="img/dtc_overview.png" alt="The DTC Planner with the sample cartridge, annotated with numbered markers" loading="lazy"></a></div><figcaption>The DTC Planner with the sample cartridge</figcaption></figure>
@@ -972,7 +989,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 <li>The SA page as it will look, heading up. Live threats from the jet's datalink are not shown here; in the jet they always stay on.</li>
 </ol>
 <h2 id="options-settings-and-troubleshooting">Options, settings and troubleshooting</h2>
-<p><strong>Options</strong> (DCS Options &gt; Special &gt; MIG-29AM &gt; "MiG-29 WW MFD"). They are read when a mission loads, so restart the mission after changing them. Keep KRN's own MiG29 box ticked: it switches the whole cockpit mod on.</p>
+<p><strong>Options</strong> (DCS Options &gt; Special &gt; MIG-29AM &gt; "SLS COLLAR MFD", "MiG-29 WW MFD" before 1.9.7). They are read when a mission loads, so restart the mission after changing them. Keep KRN's own MiG29 box ticked: it switches the whole cockpit mod on.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -992,6 +1009,22 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 <tr>
 <td>Launch warnings</td>
 <td>Off: launches show as a normal lock, no banner</td>
+</tr>
+<tr>
+<td>RWR missile warnings (1.9.7)</td>
+<td>On: warnings for missiles in the air on the RWR page and the helmet display (FOX 2 inbound, FOX 1 only with a matching SPO-15 lock, FOX 3 once its seeker locks you)</td>
+</tr>
+<tr>
+<td>HMD and HMD size (1.9.7)</td>
+<td>On: the helmet display while the visor is down; the slider sets its size</td>
+</tr>
+<tr>
+<td>Real MFI-55 cursor (1.9.7)</td>
+<td>On: a dark arrow cursor on the SA page; off: the square cursor</td>
+</tr>
+<tr>
+<td>Aggressor / Red Flag (1.9.7)</td>
+<td>On: kill X marks, KNOCK IT OFF and script messages on the MFD</td>
 </tr>
 <tr>
 <td>Moving map</td>

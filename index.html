@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MiG-29 WW MFD</title>
-<meta name="description" content="A modern MFD add-on for the DCS MiG-29A Fulcrum on KRN MODS' cockpit modernization: datalink SA page, intercept steering, navigation with time on target, fuel planning, stores, RWR and a full power-up sequence.">
-<meta property="og:title" content="MiG-29 WW MFD - Vitezovi add-on for DCS">
-<meta property="og:description" content="Datalink SA page, PICTURE and intercept, NAV with time on target, FPAS, SMS, RWR and a full power-up sequence for KRN MODS' MiG-29A(M) cockpit.">
+<title>SLS COLLAR - MFD and avionics retrofit for the DCS MiG-29A</title>
+<meta name="description" content="SLS COLLAR for the DCS MiG-29A Fulcrum: a modern MFD on KRN MODS' cockpit modernization with a datalink SA page, Link 16, air-to-air refuelling with a fixed probe, a helmet display, intercept steering, navigation, fuel planning, stores and RWR. One small setup and the SLS Hub tray tool.">
+<meta property="og:title" content="SLS COLLAR - MFD and avionics retrofit for the DCS MiG-29A">
+<meta property="og:description" content="Datalink SA page, Link 16, air-to-air refuelling, helmet display, PICTURE and intercept, NAV with time on target, FPAS, SMS and RWR for KRN MODS' MiG-29A(M) cockpit.">
+<meta property="og:image" content="https://wwnyuu.github.io/vitezovi-mig29-mfd/img/c_refuel_shark.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/x12.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -155,9 +156,10 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 
 
 <header class="site-nav"><div class="wrap">
-  <a class="brand" href="./">MiG-29 WW MFD</a>
+  <a class="brand" href="./">SLS COLLAR</a>
   <nav aria-label="Site">
     <a href="./" aria-current="page">Overview</a>
+    <a href="#new">New</a>
     <a href="#trailer">Trailer</a>
     <a href="manual.html">Pilot manual</a>
     <a href="planner/#mig29">DTC Planner</a>
@@ -166,26 +168,28 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
   </nav>
 </div></header>
 <div class="ctrl"><div class="wrap">
-  <span>BULLETIN <b>127 FAS / MFD-1</b></span>
+  <span>BULLETIN <b>SLS / COLLAR MFD-1</b></span>
   <span>REV <b>1.9.7</b></span>
+  <span>SETUP <b>0.4.2</b></span>
   <span>AIRCRAFT <b>MiG-29A FULCRUM</b></span>
   <span>BASE <b>KRN MODS COCKPIT MODERNIZATION V1.0.3</b></span>
 </div></div>
 
 <header class="hero"><div class="wrap">
   <div>
-    <div class="eyebrow">127th Vitezovi FAS · Wild Wolves</div>
-    <h1>MiG-29 WW <span>MFD</span></h1>
-    <p class="lead">A modern multifunction display for the MiG-29A in DCS: a datalink situation page, intercept steering, route navigation with time on target, fuel planning, stores, RWR, loft attack cues and a full power-up sequence. All of it runs on the retrofit MFD of KRN MODS' modernized cockpit, in metric or imperial units as the jet itself is set.</p>
-    <p class="req"><strong>Now part of SLS COLLAR.</strong> From 1.9.7 the MFD comes as SLS COLLAR by Short Leash Systems: one small setup program that downloads and installs everything, KRN MODS' "MiG-29A(M) Cockpit Modernization" V1.0.3 included, and keeps it up to date. Needs the DCS MiG-29A Fulcrum module. The physical MFD, buttons and UFCP are <a href="https://files.digitalcombatsimulator.com/en/files/3350140/" style="color:var(--blue)">KRN's work</a>; the pages are ours, and KRN's mod is included with KRN's agreement.</p>
+    <div class="eyebrow">Short Leash Systems · for the DCS MiG-29A</div>
+    <h1>SLS <span>COLLAR</span></h1>
+    <p class="lead"><b>C</b>ombat <b>O</b>verlay and <b>L</b>ink <b>L</b>ayer, <b>A</b>vionics <b>R</b>etrofit. A modern multifunction display for the MiG-29A in DCS: a datalink situation page with Link 16, intercept steering, route navigation with time on target, fuel planning, stores, RWR with missile warnings, loft attack cues, a helmet display and a full power-up sequence. New: air-to-air refuelling with a fixed probe. All of it runs on the retrofit MFD of KRN MODS' modernized cockpit, in metric or imperial units as the jet itself is set.</p>
+    <p class="req"><strong>Formerly the MiG-29 WW MFD.</strong> From 1.9.7 the add-on is SLS COLLAR by Short Leash Systems: one small setup program that downloads and installs everything, KRN MODS' "MiG-29A(M) Cockpit Modernization" V1.0.3 included, and the SLS Hub that keeps it up to date. Needs the DCS MiG-29A Fulcrum module. The physical MFD, buttons and UFCP are <a href="https://files.digitalcombatsimulator.com/en/files/3350140/" style="color:var(--blue)">KRN's work</a>; the pages are ours, and KRN's mod is included with KRN's agreement.</p>
     <div class="cta">
-      <a class="btn primary" href="https://github.com/WWNyuu/vitezovi-mig29-mfd/releases/latest/download/SLS_COLLAR_Setup_web.exe">Download SLS COLLAR setup <small>EXE · under 1 MB · v1.9.7</small></a>
+      <a class="btn primary" href="https://github.com/WWNyuu/vitezovi-mig29-mfd/releases/latest/download/SLS_COLLAR_Setup_web.exe">Download SLS COLLAR setup <small>EXE · under 1 MB · v1.9.7 · setup 0.4.2</small></a>
+      <a class="btn" href="#new">What's new</a>
       <a class="btn" href="manual.html">Pilot manual</a>
     </div>
   </div>
   <figure>
-    <div class="shot"><img src="img/x00.jpg" alt="The MFD's MENU page in the cockpit: MIG-29 WW title, the Wild Wolves squadron badge and the page labels SA, NAV, HSI, COM/NAV, FPAS, SMS, FLT, RWR" width="900" height="1057"></div>
-    <figcaption><b>SL. 1</b>MENU page, in the cockpit</figcaption>
+    <div class="shot"><img src="img/c_refuel_shark.jpg" alt="A shark-mouth MiG-29A plugged into the drogue behind an Il-78 tanker above the clouds, a second MiG on the other hose" width="1440" height="810"></div>
+    <figcaption><b>SL. 1</b>Air-to-air refuelling behind the Il-78, flown in DCS</figcaption>
   </figure>
 </div></header>
 
@@ -193,12 +197,129 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
   <div class="spec"><div class="v">10</div><div class="k">MFD pages, plus start-up and cartridge choice</div></div>
   <div class="spec"><div class="v">20–320<small>km</small></div><div class="k">SA page range, 5 steps (10–160 NM in imperial)</div></div>
   <div class="spec"><div class="v">12</div><div class="k">DCS maps with a moving chart behind the SA page</div></div>
-  <div class="spec"><div class="v">40</div><div class="k">route points drawn on the SA page</div></div>
-  <div class="spec"><div class="v">16<small>s</small></div><div class="k">cold-start boot to the cartridge choice</div></div>
+  <div class="spec"><div class="v">900<small>kg/min</small></div><div class="k">from the tanker's drogue, centreline tank included</div></div>
+  <div class="spec"><div class="v">78</div><div class="k">binds in the jet's own controls, category SLS COLLAR MFD</div></div>
   <div class="spec"><div class="v">1</div><div class="k">setup file, under 1 MB: it fetches the rest and KRN's cockpit mod</div></div>
 </div></section>
 
 <main class="wrap">
+  <section id="new" aria-labelledby="new-h">
+  <div class="section-head"><h2 id="new-h">New in SLS COLLAR</h2><span class="mono">1.9.7 · SETUP 0.4.2 · SL. N1 – SL. N13</span></div>
+
+  <article class="plate">
+    <figure class="media">
+      <div style="display:grid;gap:16px">
+        <div class="shot"><img src="img/c_refuel_tanker.jpg" alt="An Il-78 tanker trailing two hoses with a MiG-29 behind each wing pod" width="1200" height="675" loading="lazy"></div>
+        <div class="shot"><img src="img/c_refuel_pair.jpg" alt="Two MiG-29s on the Il-78's hoses over snowy mountains" width="1200" height="675" loading="lazy"></div>
+      </div>
+      <figcaption><b>SL. N1</b>Il-78 with a MiG on each hose · <b>SL. N2</b>Plugged in over the mountains</figcaption>
+    </figure>
+    <div>
+      <h3>Air-to-air refuelling</h3>
+      <p>The Fulcrum no longer goes home first. Call a probe-and-drogue tanker on the radio menu, join on the basket and plug in: fuel flows at about 900 kg a minute, the internal tanks first and then the centreline tank, and the tanker tells you when you are full.</p>
+      <ul>
+        <li>An extra in the setup and a switch in SLS Hub, needs the Link 16 overlay below.</li>
+        <li>It changes files in the DCS folder, so it fails the multiplayer integrity check. MP-safe mode in SLS Hub takes it out with one tick and puts it back when you untick it.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="plate flip">
+    <figure class="media">
+      <div style="display:grid;gap:16px">
+        <div class="shot"><img src="img/c_refuel_basket.jpg" alt="Close-up of the Il-78's drogue on the MiG-29's fixed probe, the sun behind the basket and the jet's nose art below the canopy" width="1200" height="675" loading="lazy"></div>
+        <div class="shot"><img src="img/c_probe.jpg" alt="Renders of the fixed refuelling probe on the MiG-29's left forward fuselage: front left, nozzle and elbow, left side" width="1040" height="882" loading="lazy"></div>
+      </div>
+      <figcaption><b>SL. N3</b>In the basket, flown in DCS · <b>SL. N4</b>Fixed IFR probe, renders</figcaption>
+    </figure>
+    <div>
+      <h3>Fixed IFR probe</h3>
+      <p>A refuelling probe for the MiG-29A as a 3D model, in the style of the probe-equipped export Fulcrums: brown front tube, bare alloy rear tube, fitted to the real in-game fuselage.</p>
+      <ul>
+        <li>It hangs on its own station "IFR": load it in the mission editor or the rearm window.</li>
+        <li>Needs air refuelling, and like it fails the integrity check (MP-safe mode takes it out).</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="plate">
+    <figure class="media">
+      <div class="shot"><img src="img/x01.jpg" alt="SA page: range circle with threat rings, contacts and the flight's route" width="760" height="717" loading="lazy"></div>
+      <figcaption><b>SL. N5</b>SA page; with the overlay, Link 16 tracks fill it on blocked servers too</figcaption>
+    </figure>
+    <div>
+      <h3>Link 16 overlay</h3>
+      <p>Friendly Link 16 tracks and your flight's fuel on the MFD, straight from DCS's own Link 16, so the SA and FLT pages keep working on servers that block the export. With an AWACS up you see the friendly picture; your own jet's data always comes from the export.</p>
+      <ul>
+        <li>A program file (DLL) that DCS loads from Saved Games. It does not touch the DCS folder, but some antivirus tools ask about it.</li>
+        <li>A DCS update can stop it working until COLLAR is updated; SLS Hub then offers the update.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="plate">
+    <figure class="media">
+      <div style="display:grid;gap:16px">
+        <div class="shot"><img src="img/c_hub_switches.jpg" alt="SLS Hub on Windows, Switches page: MP-safe mode, moving-map charts, hidden UFCP camera, night vision goggles, HUD symbols, Link 16 overlay, air refuelling and fixed IFR probe, each with its integrity-check label" width="966" height="667" loading="lazy"></div>
+        <div class="pair">
+          <div class="shot"><img src="img/c_hub_settings.jpg" alt="SLS Hub Settings page: units on the MFD, skip the start-up sequence, HUD starts in STOCK, ADD or REPLACE" width="967" height="670" loading="lazy"></div>
+          <div class="shot"><img src="img/c_hub_updates.jpg" alt="SLS Hub Updates page: Stable channel, look for updates by itself, up to date" width="966" height="674" loading="lazy"></div>
+        </div>
+      </div>
+      <figcaption><b>SL. N6</b>SLS Hub: Switches · <b>SL. N7</b>Settings · <b>SL. N8</b>Updates</figcaption>
+    </figure>
+    <div>
+      <h3>One setup, and SLS Hub in your tray</h3>
+      <p>No more unzipping. The setup finds your DCS and Saved Games folders, fetches COLLAR and KRN's cockpit mod, and lets you tick what you want: Full, Bolt-on only, or your own pick. Every feature says what it does to the integrity check: IC-SAFE, WITH CARE, BREAKS IC or NATIVE.</p>
+      <ul>
+        <li>SLS Hub stays in the tray: a switch for every feature and MP-safe mode for strict servers.</li>
+        <li>Settings: units on the MFD, the start-up sequence, and which HUD style you start in. They can change while DCS runs.</li>
+        <li>Updates come over GitHub on the Stable channel; the hub looks by itself but downloads nothing without your click.</li>
+        <li>After a DCS update or repair it notices what DCS put back and offers Repair. Remove puts DCS and KRN's mod back exactly as they were.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="plate flip">
+    <figure class="media">
+      <div class="shot"><img src="img/c_hmd.jpg" alt="Cockpit view to the left of the HUD with the helmet display: speed, altitude, steerpoint, gun rounds and a wingman's marker over the sky, the FPAS page on the MFD below" width="1000" height="1050" loading="lazy"></div>
+      <figcaption><b>SL. N9</b>Helmet display, looking left of the HUD</figcaption>
+    </figure>
+    <div>
+      <h3>Helmet display</h3>
+      <p>Visor down (bind "HMD on/off") and the helmet display goes wherever you look: heading, speed, altitude, the steerpoint, datalink contacts, your flight, SPO-15 threats and missile warnings.</p>
+      <ul>
+        <li>FPAS right keys: HMD+ / HMD- brightness, VISR (display without the visor), HMD RWR, HMD FLT.</li>
+        <li>On and its size in DCS's Special options. It changes nothing in ED's files.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="plate">
+    <figure class="media">
+      <div style="display:grid;gap:16px">
+        <div class="shot"><img src="img/c_hud_bomb.jpg" alt="COLLAR HUD in REPLACE style: bomb CCIP with FAB-500, steerpoint P2 readout, heading tape, speed and altitude" width="960" height="720" loading="lazy"></div>
+        <div class="shot"><img src="img/c_hud_rkt.jpg" alt="COLLAR HUD: rocket CCIP with S-8KOM, range scale on the left, steerpoint readout" width="900" height="650" loading="lazy"></div>
+      </div>
+      <figcaption><b>SL. N10</b>Bomb CCIP, FAB-500 · <b>SL. N11</b>Rocket CCIP with range scale, S-8</figcaption>
+    </figure>
+    <div>
+      <h3>HUD symbols</h3>
+      <p>Optional, and it breaks the integrity check: COLLAR's symbols on the MiG-29A's own HUD. The bind "HUD style" steps STOCK / ADD / REPLACE in flight; MP-safe mode takes it out.</p>
+      <ul>
+        <li>Steerpoint readout, heading tape, speed and altitude, vertical speed arc; ILS with the gear down, on a decluttered landing HUD.</li>
+        <li>Air-to-ground CCIP for gun, rockets and bombs with a range scale, CCRP on the steerpoint or a point you designate on the HUD.</li>
+        <li>Air-to-air lock marker, radar contacts and launch zone; "HUD declutter" in three steps.</li>
+      </ul>
+    </div>
+  </article>
+
+  <div style="padding-block:8px 40px;border-top:1px solid var(--rule);padding-top:40px">
+    <h3 style="font-size:30px;text-transform:uppercase;margin-bottom:14px">More on the MFD</h3>
+    <p>Missile warnings on the RWR page, airfields, steerpoint names and mission editor drawings on the SA page, your own radar contacts in the picture, SA cursor binds, ILS bars and flight director on the HSI page, TRUE / MAG, a flight of eight, key backlight and click, night vision goggles. The full list is in the <a href="#revisions" style="color:var(--blue)">revisions</a> and the <a href="manual.html#new-in-collar" style="color:var(--blue)">pilot manual</a>.</p>
+  </div>
+  </section>
+
   <section class="trailer" id="trailer" aria-labelledby="trailer-h">
     <div class="section-head"><h2 id="trailer-h">Trailer</h2><span class="mono">2:00</span></div>
     <figure>
@@ -224,7 +345,8 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
         <li>Ground threats as rings, your route, markpoints and the cartridge's FLOT, borders and areas.</li>
         <li>H1–H5 put the cursor on the nearest five hostiles; the datablock gives bearing, range, bullseye, altitude and type.</li>
         <li>EXP zooms around a contact and follows it; the SYM rocker declutters in five steps.</li>
-        <li>On servers that block export, the server's EWR picture reports (NM or km) fill the page instead.</li>
+        <li>On servers that block export, the Link 16 overlay (an extra) brings the friendly picture back, and the server's EWR picture reports (NM or km) fill in the rest.</li>
+        <li>Airfields with runway lines and names, steerpoint names, mission editor drawings (GEO: ALL, DTC, OFF), height-difference labels and SPO-15 threats on the page.</li>
       </ul>
     </div>
   </article>
@@ -290,7 +412,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
       <div class="shot"><img src="img/x08.jpg" alt="FLT page: adding friendly aircraft, players first, to your flight" width="760" height="898"></div>
       <figcaption><b>SL. 9</b>FLT</figcaption>
       <h3>Flight, stores, RWR</h3>
-      <p>Your flight's positions and status, every station's stores, the SPO-15 picture with launch warnings, and a LOFT page for rocket and bomb toss attacks.</p>
+      <p>Your flight's positions and status, every station's stores, the SPO-15 picture with launch and missile warnings, and a LOFT page for rocket and bomb toss attacks.</p>
     </figure>
   </div>
 
@@ -298,14 +420,14 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
   <article class="plate">
     <figure class="media">
       <div class="pair">
-        <div class="shot"><img src="img/x09.gif" alt="Animated start-up: screen test grid, boot ROM text, software boot log and the squadron badge" width="450" height="575"></div>
+        <div class="shot"><img src="img/c_menu.jpg" alt="MENU page after the start-up: SLS COLLAR title and the Short Leash COLLAR badge, page labels SA, NAV, HSI, COM/NAV, FPAS, SMS, FLT, RWR, LOFT" width="760" height="872"></div>
         <div class="shot"><img src="img/x10.jpg" alt="Built-in test checklist with GO lines and the aligned latitude and longitude" width="484" height="704"></div>
       </div>
-      <figcaption><b>SL. 10</b>Boot sequence · <b>SL. 11</b>Built-in test</figcaption>
+      <figcaption><b>SL. 10</b>MENU page with the COLLAR badge · <b>SL. 11</b>Built-in test</figcaption>
     </figure>
     <div>
       <h3>A display that starts like a real one</h3>
-      <p>The MFD runs on the jet's DC power. On a cold start it stays dark until the battery is on and you press PWR. Then it boots: screen test, boot ROM, software log, the squadron badge, a built-in test checklist with your aligned position, and the cartridge choice.</p>
+      <p>The MFD runs on the jet's DC power. On a cold start it stays dark until the battery is on and you press PWR. Then it boots: screen test, boot ROM, software log, the badge, a built-in test checklist with your aligned position, and the cartridge choice.</p>
       <ul>
         <li>Hold PWR for 2 seconds, then let go to switch off; it cannot be knocked off by accident.</li>
         <li>A short power blink keeps your page; a real power loss, like a rearm, means a full restart.</li>
@@ -316,13 +438,13 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 
   <article class="plate flip">
     <figure class="media">
-      <div class="shot" style="max-width:420px"><img src="img/x11.jpg" alt="SELECT CARTRIDGE screen: cartridge cards, a route preview with points and FLOT, and what the cartridge holds" width="484" height="704"></div>
+      <div class="shot" style="max-width:420px"><img src="img/c_cart.jpg" alt="SELECT CARTRIDGE screen with COLLAR FLIGHT 40 selected: cartridge cards, a route preview and what the cartridge holds" width="760" height="872"></div>
       <figcaption><b>SL. 12</b>Cartridge choice after the BIT</figcaption>
     </figure>
     <div>
       <h3>Cartridges and the DTC Planner</h3>
       <p>Pick the mission's data cartridge right after start-up: route preview, flight members, radio presets and drawings at a glance. Cartridges are DCS's own MiG-29 .dtc files, so the jet's navigation gets its waypoints, airfields and RSBN at the same time.</p>
-      <p>The Vitezovi DTC Planner comes with it: one offline HTML file with every DCS map built in. Plan routes, threat rings, FLOT and CAP areas, and save the cartridge with its drawings.</p>
+      <p>The COLLAR Planner comes with it: one offline HTML file with every DCS map built in. Plan routes, threat rings, FLOT and CAP areas, and save the cartridge with its drawings.</p>
       <p>It also runs online, as the WW DTC Planner that makes the cartridges for the <a href="https://wwnyuu.github.io/F15C-SIT-WW/" style="color:var(--blue)">F-15C SIT (WW)</a> and <a href="https://wwnyuu.github.io/SU27-SRS-radio-implementation/" style="color:var(--blue)">Su-27 Radio (WW)</a> add-ons too: pick MiG-29A at the top.</p>
       <div class="cta"><a class="btn primary" href="planner/#mig29">Open the DTC Planner</a></div>
     </div>
@@ -334,8 +456,15 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
     <h2>Install</h2>
     <p style="margin-top:16px;color:var(--ink-2)">One setup program does it all. It downloads SLS COLLAR and KRN's cockpit mod (about 155 MB), lets you pick the features and marks each one as safe for the multiplayer integrity check or not. Remove puts DCS and KRN's mod back exactly as they were.</p>
     <p style="margin-top:12px;color:var(--ink-2)">Still on the hand-installed add-on? <a href="downloads/Vitezovi_MiG-29_MFD_Addon_v1.8.6.zip" style="color:var(--blue)">v1.8.6 as a ZIP</a> stays available; it needs KRN's mod installed first.</p>
+    <figure style="margin:28px 0 0">
+      <div style="display:grid;gap:12px">
+        <div class="shot"><img src="img/c_setup_start.jpg" alt="SLS COLLAR setup opening screen: Combat Overlay and Link Layer, Avionics Retrofit, COLLAR for the MiG-29A 1.9.7, and a self test of payload, KRN cockpit mod, DCS folders" width="966" height="684" loading="lazy"></div>
+        <div class="shot"><img src="img/c_setup_features.jpg" alt="Setup Features page: Full, Bolt-on only or Custom, each feature with its integrity-check badge" width="965" height="680" loading="lazy"></div>
+      </div>
+      <figcaption><b>SL. N12</b>Setup opening screen · <b>SL. N13</b>Features page</figcaption>
+    </figure>
   </div>
-  <ol class="steps">
+  <ol class="steps" style="align-content:start">
     <li><div><b>Download the setup</b><span><a href="https://github.com/WWNyuu/vitezovi-mig29-mfd/releases/latest/download/SLS_COLLAR_Setup_web.exe" style="color:var(--blue)">SLS_COLLAR_Setup_web.exe</a>, under 1 MB. It is not code-signed, so Windows SmartScreen warns on the first start: choose "More info", then "Run anyway".</span></div></li>
     <li><div><b>Run it with DCS closed</b><span>It finds your DCS and Saved Games folders, downloads the files and asks what to install: Full, Bolt-on only (nothing that touches the integrity check) or your own pick.</span></div></li>
     <li><div><b>Fly</b><span>Battery on, press PWR on the MFD's top-left rocker, choose a cartridge. The <a href="manual.html" style="color:var(--blue)">pilot manual</a> explains the pages.</span></div></li>
@@ -344,12 +473,17 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 </div></section>
 
 <section class="wrap">
-  <div class="section-head"><h2>Revisions</h2></div>
+  <div class="section-head" id="revisions"><h2>Revisions</h2></div>
   <div class="rev-wrap">
     <table>
       <thead><tr><th>Rev</th><th>Added</th></tr></thead>
       <tbody>
-        <tr><td>1.9.7</td><td>Released as SLS COLLAR: one setup program (it brings KRN's cockpit mod, feature choice with integrity-check marks, Remove) and the SLS Hub tray tool (feature switches, MP-safe mode, Repair after a DCS update, updates with one click). Avionics: helmet-mounted display, optional new HUD symbology (breaks the integrity check; off in MP-safe mode), missile warnings on the RWR page, hidden UFCP camera, SA page with airfield and steerpoint names, cursor position, mission editor drawings and SPO-15 above/below lamps, LOFT wind correction</td></tr>
+        <tr><td>0.4.2</td><td>Setup and SLS Hub 0.4.2 (COLLAR 1.9.7): the fixed IFR probe gets its own paint, brown front tube and bare alloy rear tube; the update repaints an installed probe</td></tr>
+        <tr><td>0.4.1</td><td>Setup and SLS Hub 0.4.1 (COLLAR 1.9.7): three extras, each a tick in the setup and a switch in SLS Hub. Link 16 overlay (friendly Link 16 tracks and flight fuel on the MFD, also where the export is blocked), air-to-air refuelling (probe and drogue, about 900 kg a minute, centreline tank included, "refuelling complete" call) and the fixed IFR probe on its own station "IFR". MP-safe mode takes refuelling and the probe out with one tick. Updating from 0.4.0 leaves the extras off until you tick them</td></tr>
+        <tr><td>1.9.7</td><td>Released as SLS COLLAR: one setup program (it brings KRN's cockpit mod, feature choice with integrity-check marks, Remove) and the SLS Hub tray tool (feature switches, MP-safe mode, Repair after a DCS update, updates with one click). Avionics: helmet-mounted display, optional new HUD symbology (breaks the integrity check; off in MP-safe mode), missile warnings on the RWR page, hidden UFCP camera, SA page with airfield and steerpoint names, cursor position, mission editor drawings and SPO-15 above/below lamps, your own radar contacts in the picture, SA cursor binds (the cursor stays on its contact when the range changes), LOFT wind correction, key backlight and key click. Fix: speed on the HSI page read low at high Mach</td></tr>
+        <tr><td>1.8.9</td><td>UFCP keys 5 / 6 step only the SRS UHF radio (no longer the R-862 too), keys 9 / 10 the SRS VHF radio; SRS VHF on the UFCP bottom line; R-862 channels learnt from the jet's radio (LEARN key); UFCP shows the steerpoint from spawn instead of KRN's placeholder; left radio display shows the frequency the R-862 is really on. Fixes: RWR rear left and right were mirrored (RWR page and SA), RWR page now 20 updates a second; RSBN channel one too high on NAV; steerpoints picked with the STP switch or the NAV panel now sequence on by themselves</td></tr>
+        <tr><td>1.8.8</td><td>Flight of up to eight with place numbers in the SA symbols, you in the FLIGHT list and UP to reorder; TRUE / MAG heading switch on the MENU page; mission cartridge radio presets on the COM page; LOFT SHOOT cue red; thinner radar cone</td></tr>
+        <tr><td>1.8.7</td><td>ILS-style bars on the HSI page's attitude ball for the runway end you are lined up with (beacons from the maps, every runway end), approach name and distance</td></tr>
         <tr><td>1.8.6</td><td>Night vision goggles for the MiG-29A (Options &gt; Special) and an NVG mode button; UFCP and radio display follow the MFD brightness; SRS radio presets in the DTC cartridge; squawk and IDENT (SRS); radar range per aircraft type on the datalink picture; units switch in flight. SA page: radar cone while the radar is on, as long as the radar range of the mode knob (100 / 10 / 150 / 50 km), decentred range ring 1.5 times further ahead, your missiles in flight with time to target, bigger contacts with two-line labels, bigger bold target box, airfields. HSI page with flight instruments, ALT MAX / MIN warnings, flight director and course on the route leg. Cyrillic SPO-15 letters on the RWR page. UFCP COM and circle keys, HDD repeater. Lighter on DCS</td></tr>
         <tr><td>1.8.5</td><td>COM/NAV: SRS radios 2 (VHF, ARC-186) and 3 (UHF, ARC-164) next to the R-862: 20 presets each, channel and volume buttons, frequency entry on the UFCP keypad, SYNC to SRS, 8 new binds; presets and channels kept between flights. Updated package 16 Nov: datalink no longer lost (NO DL BUSY) when SRS is not running; no more endless loading screen on big maps (sharpest chart only within 300 km of the spawn)</td></tr>
         <tr><td>1.8.4</td><td>New LOFT page (MENU right 5) for loft attacks with S-8 / S-24B rockets and FAB / OFAB / BetAB / RBK bombs on the steerpoint: range bar (MIN / OPT / MAX), pitch ladder with the release angle, PULL countdown for a 4 g pull, SHOOT (±50 m for bombs and S-24B) and IN RNG 500 m early for S-8 ripples and RBK, side view of the trajectory</td></tr>
@@ -378,7 +512,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
   <div class="credits">
     <img src="img/x12.png" alt="127th Vitezovi FAS Wild Wolves squadron badge" width="360" height="360">
     <div>
-      <p>MFD pages, start-up, datalink and DTC Planner: the 127th Vitezovi FAS "Wild Wolves".</p>
+      <p>SLS COLLAR by Short Leash Systems. MFD pages, start-up, datalink, Link 16 overlay, air refuelling, IFR probe, setup, SLS Hub and the planner: the 127th Vitezovi FAS "Wild Wolves".</p>
       <p>MiG-29A(M) Cockpit Modernization (the MFD, UFCP and their model and textures): KRN MODS. DCS World and the MiG-29A Fulcrum: Eagle Dynamics. MFD font: Share Tech Mono (SIL Open Font License).</p>
     </div>
   </div>
