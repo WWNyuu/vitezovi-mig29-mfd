@@ -204,7 +204,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 
 <main class="wrap">
   <section id="new" aria-labelledby="new-h">
-  <div class="section-head"><h2 id="new-h">New in SLS COLLAR</h2><span class="mono">1.9.7 · SETUP 0.4.2 · SL. N1 – SL. N6</span></div>
+  <div class="section-head"><h2 id="new-h">New in SLS COLLAR</h2><span class="mono">1.9.7 · SETUP 0.4.2 · SL. N1 – SL. N13</span></div>
 
   <article class="plate">
     <figure class="media">
@@ -257,35 +257,66 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
     </div>
   </article>
 
-  <article class="plate" style="grid-template-columns:minmax(0,1fr);gap:28px">
+  <article class="plate">
     <figure class="media">
-      <div class="shot"><img src="img/c_hub.jpg" alt="The setup's Extras page with Link 16 overlay, air refuelling and fixed IFR probe, and the SLS Hub Switches page with an integrity-check label on every feature" width="1240" height="451" loading="lazy"></div>
-      <figcaption><b>SL. N6</b>Setup, Extras page · SLS Hub, Switches page</figcaption>
+      <div style="display:grid;gap:16px">
+        <div class="shot"><img src="img/c_hub_switches.jpg" alt="SLS Hub on Windows, Switches page: MP-safe mode, moving-map charts, hidden UFCP camera, night vision goggles, HUD symbols, Link 16 overlay, air refuelling and fixed IFR probe, each with its integrity-check label" width="966" height="667" loading="lazy"></div>
+        <div class="pair">
+          <div class="shot"><img src="img/c_hub_settings.jpg" alt="SLS Hub Settings page: units on the MFD, skip the start-up sequence, HUD starts in STOCK, ADD or REPLACE" width="967" height="670" loading="lazy"></div>
+          <div class="shot"><img src="img/c_hub_updates.jpg" alt="SLS Hub Updates page: Stable channel, look for updates by itself, up to date" width="966" height="674" loading="lazy"></div>
+        </div>
+      </div>
+      <figcaption><b>SL. N6</b>SLS Hub: Switches · <b>SL. N7</b>Settings · <b>SL. N8</b>Updates</figcaption>
     </figure>
     <div>
       <h3>One setup, and SLS Hub in your tray</h3>
       <p>No more unzipping. The setup finds your DCS and Saved Games folders, fetches COLLAR and KRN's cockpit mod, and lets you tick what you want: Full, Bolt-on only, or your own pick. Every feature says what it does to the integrity check: IC-SAFE, WITH CARE, BREAKS IC or NATIVE.</p>
       <ul>
-        <li>SLS Hub stays in the tray: a switch for every feature, MP-safe mode for strict servers, Status, and new versions with one click.</li>
-        <li>After a DCS update or repair it notices what DCS put back and offers Repair.</li>
-        <li>Remove puts DCS and KRN's mod back exactly as they were.</li>
+        <li>SLS Hub stays in the tray: a switch for every feature and MP-safe mode for strict servers.</li>
+        <li>Settings: units on the MFD, the start-up sequence, and which HUD style you start in. They can change while DCS runs.</li>
+        <li>Updates come over GitHub on the Stable channel; the hub looks by itself but downloads nothing without your click.</li>
+        <li>After a DCS update or repair it notices what DCS put back and offers Repair. Remove puts DCS and KRN's mod back exactly as they were.</li>
       </ul>
     </div>
   </article>
 
-  <div class="trio">
+  <article class="plate flip">
+    <figure class="media">
+      <div class="shot"><img src="img/c_hmd.jpg" alt="Cockpit view to the left of the HUD with the helmet display: speed, altitude, steerpoint, gun rounds and a wingman's marker over the sky, the FPAS page on the MFD below" width="1000" height="1050" loading="lazy"></div>
+      <figcaption><b>SL. N9</b>Helmet display, looking left of the HUD</figcaption>
+    </figure>
     <div>
       <h3>Helmet display</h3>
-      <p>Visor down (bind "HMD on/off") and a helmet display shows heading, speed, altitude, the steerpoint, datalink contacts, your flight, SPO-15 threats and missile warnings. Brightness and options on the FPAS page.</p>
+      <p>Visor down (bind "HMD on/off") and the helmet display goes wherever you look: heading, speed, altitude, the steerpoint, datalink contacts, your flight, SPO-15 threats and missile warnings.</p>
+      <ul>
+        <li>FPAS right keys: HMD+ / HMD- brightness, VISR (display without the visor), HMD RWR, HMD FLT.</li>
+        <li>On and its size in DCS's Special options. It changes nothing in ED's files.</li>
+      </ul>
     </div>
+  </article>
+
+  <article class="plate">
+    <figure class="media">
+      <div style="display:grid;gap:16px">
+        <div class="shot"><img src="img/c_hud_bomb.jpg" alt="COLLAR HUD in REPLACE style: bomb CCIP with FAB-500, steerpoint P2 readout, heading tape, speed and altitude" width="960" height="720" loading="lazy"></div>
+        <div class="shot"><img src="img/c_hud_rkt.jpg" alt="COLLAR HUD: rocket CCIP with S-8KOM, range scale on the left, steerpoint readout" width="900" height="650" loading="lazy"></div>
+      </div>
+      <figcaption><b>SL. N10</b>Bomb CCIP, FAB-500 · <b>SL. N11</b>Rocket CCIP with range scale, S-8</figcaption>
+    </figure>
     <div>
       <h3>HUD symbols</h3>
-      <p>Optional, breaks the integrity check: COLLAR's symbols on the MiG-29A's own HUD. Steerpoint and ILS with the gear down, heading tape, vertical speed arc, radar contacts and launch zone, a CCIP / CCRP air-to-ground sight. STOCK / ADD / REPLACE in flight.</p>
+      <p>Optional, and it breaks the integrity check: COLLAR's symbols on the MiG-29A's own HUD. The bind "HUD style" steps STOCK / ADD / REPLACE in flight; MP-safe mode takes it out.</p>
+      <ul>
+        <li>Steerpoint readout, heading tape, speed and altitude, vertical speed arc; ILS with the gear down, on a decluttered landing HUD.</li>
+        <li>Air-to-ground CCIP for gun, rockets and bombs with a range scale, CCRP on the steerpoint or a point you designate on the HUD.</li>
+        <li>Air-to-air lock marker, radar contacts and launch zone; "HUD declutter" in three steps.</li>
+      </ul>
     </div>
-    <div>
-      <h3>More on the MFD</h3>
-      <p>Missile warnings on the RWR page, airfields, steerpoint names and mission editor drawings on the SA page, your own radar contacts in the picture, SA cursor binds, ILS bars and flight director on the HSI page, TRUE / MAG, a flight of eight, key backlight and click, night vision goggles.</p>
-    </div>
+  </article>
+
+  <div style="padding-block:8px 40px;border-top:1px solid var(--rule);padding-top:40px">
+    <h3 style="font-size:30px;text-transform:uppercase;margin-bottom:14px">More on the MFD</h3>
+    <p>Missile warnings on the RWR page, airfields, steerpoint names and mission editor drawings on the SA page, your own radar contacts in the picture, SA cursor binds, ILS bars and flight director on the HSI page, TRUE / MAG, a flight of eight, key backlight and click, night vision goggles. The full list is in the <a href="#revisions" style="color:var(--blue)">revisions</a> and the <a href="manual.html#new-in-collar" style="color:var(--blue)">pilot manual</a>.</p>
   </div>
   </section>
 
@@ -389,10 +420,10 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
   <article class="plate">
     <figure class="media">
       <div class="pair">
-        <div class="shot"><img src="img/x09.gif" alt="Animated start-up: screen test grid, boot ROM text, software boot log and the squadron badge" width="450" height="575"></div>
+        <div class="shot"><img src="img/c_menu.jpg" alt="MENU page after the start-up: SLS COLLAR title and the Short Leash COLLAR badge, page labels SA, NAV, HSI, COM/NAV, FPAS, SMS, FLT, RWR, LOFT" width="760" height="872"></div>
         <div class="shot"><img src="img/x10.jpg" alt="Built-in test checklist with GO lines and the aligned latitude and longitude" width="484" height="704"></div>
       </div>
-      <figcaption><b>SL. 10</b>Boot sequence · <b>SL. 11</b>Built-in test</figcaption>
+      <figcaption><b>SL. 10</b>MENU page with the COLLAR badge · <b>SL. 11</b>Built-in test</figcaption>
     </figure>
     <div>
       <h3>A display that starts like a real one</h3>
@@ -407,7 +438,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 
   <article class="plate flip">
     <figure class="media">
-      <div class="shot" style="max-width:420px"><img src="img/x11.jpg" alt="SELECT CARTRIDGE screen: cartridge cards, a route preview with points and FLOT, and what the cartridge holds" width="484" height="704"></div>
+      <div class="shot" style="max-width:420px"><img src="img/c_cart.jpg" alt="SELECT CARTRIDGE screen with COLLAR FLIGHT 40 selected: cartridge cards, a route preview and what the cartridge holds" width="760" height="872"></div>
       <figcaption><b>SL. 12</b>Cartridge choice after the BIT</figcaption>
     </figure>
     <div>
@@ -425,6 +456,13 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
     <h2>Install</h2>
     <p style="margin-top:16px;color:var(--ink-2)">One setup program does it all. It downloads SLS COLLAR and KRN's cockpit mod (about 155 MB), lets you pick the features and marks each one as safe for the multiplayer integrity check or not. Remove puts DCS and KRN's mod back exactly as they were.</p>
     <p style="margin-top:12px;color:var(--ink-2)">Still on the hand-installed add-on? <a href="downloads/Vitezovi_MiG-29_MFD_Addon_v1.8.6.zip" style="color:var(--blue)">v1.8.6 as a ZIP</a> stays available; it needs KRN's mod installed first.</p>
+    <figure style="margin:28px 0 0">
+      <div style="display:grid;gap:12px">
+        <div class="shot"><img src="img/c_setup_start.jpg" alt="SLS COLLAR setup opening screen: Combat Overlay and Link Layer, Avionics Retrofit, COLLAR for the MiG-29A 1.9.7, and a self test of payload, KRN cockpit mod, DCS folders" width="966" height="684" loading="lazy"></div>
+        <div class="shot"><img src="img/c_setup_features.jpg" alt="Setup Features page: Full, Bolt-on only or Custom, each feature with its integrity-check badge" width="965" height="680" loading="lazy"></div>
+      </div>
+      <figcaption><b>SL. N12</b>Setup opening screen · <b>SL. N13</b>Features page</figcaption>
+    </figure>
   </div>
   <ol class="steps">
     <li><div><b>Download the setup</b><span><a href="https://github.com/WWNyuu/vitezovi-mig29-mfd/releases/latest/download/SLS_COLLAR_Setup_web.exe" style="color:var(--blue)">SLS_COLLAR_Setup_web.exe</a>, under 1 MB. It is not code-signed, so Windows SmartScreen warns on the first start: choose "More info", then "Run anyway".</span></div></li>
@@ -435,7 +473,7 @@ td:first-child { font-family: var(--mono); color: var(--red); white-space: nowra
 </div></section>
 
 <section class="wrap">
-  <div class="section-head"><h2>Revisions</h2></div>
+  <div class="section-head" id="revisions"><h2>Revisions</h2></div>
   <div class="rev-wrap">
     <table>
       <thead><tr><th>Rev</th><th>Added</th></tr></thead>
